@@ -56,16 +56,23 @@
       <div class="container">
         <div class="header-area">
           <div class="logo">Special Design</div>
-          <ul>
-            <li>
-              <a href="#" class="" data-section=".about-us">About Us</a>
-            </li>
-            <li><a href="#" data-section=".our-skills">Our Skills</a></li>
-            <li><a href="#" data-section=".gallary">Our Gallary</a></li>
-            <li><a href="#" data-section=".timline">Timline</a></li>
-            <li><a href="#" data-section=".our-feturs">Our Feturs</a></li>
-            <li><a href="#" data-section=".testimonals">Testimonals</a></li>
-          </ul>
+          <div class="link-container">
+            <ul class="open">
+              <li>
+                <a href="#" class="" data-section=".about-us">About Us</a>
+              </li>
+              <li><a href="#" data-section=".our-skills">Our Skills</a></li>
+              <li><a href="#" data-section=".gallary">Our Gallary</a></li>
+              <li><a href="#" data-section=".timline">Timline</a></li>
+              <li><a href="#" data-section=".our-feturs">Our Feturs</a></li>
+              <li><a href="#" data-section=".testimonals">Testimonals</a></li>
+            </ul>
+            <button class="links-toggle">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
         </div>
       </div>
       <div class="intro-text">
@@ -260,7 +267,6 @@
             Soluta, molestias!
           </p>
         </div>
-        <div class="clearfix"></div>
       </div>
     </div>
     <!-- End Our Feturs Section  -->
@@ -268,43 +274,45 @@
     <div class="testimonals">
       <div class="container">
         <h2>Testimonals :</h2>
-        <div class="test-box">
-          <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Doloremque
-            aliquid esse illum cum debitis harum provident, dolorum labore
-            temporibus libero a at minima soluta reiciendis quaerat impedit
-            laudantium corporis animi?
-          </p>
-          <div class="personal-detail">
-            <img src="https://placehold.co/80x80/DDD/333" alt="" />
-            <h4>Ahmed Ali</h4>
-            <p>CEO Eng</p>
+        <div class="test-boxs">
+          <div class="test-box">
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Doloremque aliquid esse illum cum debitis harum provident, dolorum
+              labore temporibus libero a at minima soluta reiciendis quaerat
+              impedit laudantium corporis animi?
+            </p>
+            <div class="personal-detail">
+              <img src="https://placehold.co/80x80/DDD/333" alt="" />
+              <h4>Ahmed Ali</h4>
+              <p>CEO Eng</p>
+            </div>
           </div>
-        </div>
-        <div class="test-box">
-          <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Doloremque
-            aliquid esse illum cum debitis harum provident, dolorum labore
-            temporibus libero a at minima soluta reiciendis quaerat impedit
-            laudantium corporis animi?
-          </p>
-          <div class="personal-detail">
-            <img src="https://placehold.co/80x80/DDD/333" alt="" />
-            <h4>Ahmed Ali</h4>
-            <p>CEO Eng</p>
+          <div class="test-box">
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Doloremque aliquid esse illum cum debitis harum provident, dolorum
+              labore temporibus libero a at minima soluta reiciendis quaerat
+              impedit laudantium corporis animi?
+            </p>
+            <div class="personal-detail">
+              <img src="https://placehold.co/80x80/DDD/333" alt="" />
+              <h4>Ahmed Ali</h4>
+              <p>CEO Eng</p>
+            </div>
           </div>
-        </div>
-        <div class="test-box">
-          <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Doloremque
-            aliquid esse illum cum debitis harum provident, dolorum labore
-            temporibus libero a at minima soluta reiciendis quaerat impedit
-            laudantium corporis animi?
-          </p>
-          <div class="personal-detail">
-            <img src="https://placehold.co/80x80/DDD/333" alt="" />
-            <h4>Ahmed Ali</h4>
-            <p>CEO Eng</p>
+          <div class="test-box">
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Doloremque aliquid esse illum cum debitis harum provident, dolorum
+              labore temporibus libero a at minima soluta reiciendis quaerat
+              impedit laudantium corporis animi?
+            </p>
+            <div class="personal-detail">
+              <img src="https://placehold.co/80x80/DDD/333" alt="" />
+              <h4>Ahmed Ali</h4>
+              <p>CEO Eng</p>
+            </div>
           </div>
         </div>
       </div>
@@ -328,7 +336,45 @@
     <!-- End nav-bolits section  -->
     <!-- Start Contact US Section  -->
     <div class="contact">
-      
+      <div class="container">
+        <h2>Contact US</h2>
+        <form action="">
+          <div class="left">
+            <input
+              type="text"
+              placeholder="Enter Your Name"
+              name="userName"
+              id=""
+            />
+            <input
+              type="text"
+              placeholder="Enter Your Phone Number"
+              name="phone"
+              id=""
+            />
+            <input
+              type="email"
+              placeholder="Enter Your Email"
+              name="email"
+              id=""
+            />
+            <input
+              type="text"
+              placeholder="Enter The Subject Title"
+              name="subject"
+              id=""
+            />
+          </div>
+          <div class="right">
+            <textarea
+              placeholder="Enter Your Message"
+              name="message"
+              id=""
+            ></textarea>
+            <input type="submit" value="Send Message" />
+          </div>
+        </form>
+      </div>
     </div>
     <!-- End Contact US Section  -->
     <script src="js/master.js"></script>
