@@ -8,6 +8,7 @@ settingButton.onclick = function () {
   // تذكر حطينا توجيل عشان اذا موجود يحذفه واذا مش موجود يحطه
 };
 
+
 // check if the user save color in local storage
 let mainColor = localStorage.getItem("main-color");
 let lisElement = localStorage.getItem("colors-html");
@@ -155,7 +156,7 @@ showbollets.forEach((sp) => {
 });
 
 // Reset all local storge
-document.querySelector(".reset-btn").onclick = function (){
+document.querySelector(".reset-btn").onclick = function () {
   localStorage.removeItem("back-image");
   localStorage.removeItem("bollets-html");
   localStorage.removeItem("cha-back-stat");
@@ -264,3 +265,30 @@ function goSomeWhere(elements) {
 }
 goSomeWhere(bollits);
 goSomeWhere(links);
+
+// Toggle the links lest
+let toggleBtn = document.querySelector(".header-area .links-toggle");
+let theLinks = document.querySelector(".link-container ul");
+
+toggleBtn.onclick = function (e) {
+  e.stopPropagation(); //مهم جدا يعمل على ان الضغط يتم على الزر نفسه مش عالسبان اللي فيه
+
+  this.classList.toggle("menu-active");
+
+  theLinks.classList.toggle("open");
+};
+
+// stop propaganda in links list
+theLinks.onclick = function (e) {
+  e.stopPropagation();
+};
+
+// close the menu when the user click anywhare
+document.onclick = function (e) {
+  if (e.target !== toggleBtn && e.target !== theLinks) {
+    if (theLinks.classList.contains("open")) {
+      toggleBtn.classList.toggle("menu-active");
+      theLinks.classList.toggle("open");
+    }
+  }
+};

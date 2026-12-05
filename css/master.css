@@ -146,6 +146,10 @@ body {
   left: 0;
   z-index: 1;
 }
+.landing-page .container {
+  position: relative;
+  z-index: 1000;
+}
 .header-area {
   position: relative;
   z-index: 2;
@@ -170,8 +174,7 @@ body {
   color: white;
   transition: 0.3s;
 }
-.header-area ul li a:hover,
-.header-area ul li a.active {
+.header-area ul li a:hover {
   color: var(--main-color);
 }
 .header-area .links-toggle {
@@ -181,6 +184,15 @@ body {
   border: none;
   width: 40px;
   cursor: pointer;
+}
+.header-area .links-toggle.menu-active::before {
+  content: "";
+  border-style: solid;
+  border-width: 15px;
+  border-color: transparent transparent #fff transparent;
+  position: absolute;
+  bottom: -19px;
+  right: 5px;
 }
 .header-area .links-toggle span {
   display: block;
@@ -468,7 +480,7 @@ body {
 }
 .our-feturs .container {
   display: grid;
-  grid-template-columns: repeat(auto-fit , minmax(380px , 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
 }
 .our-feturs .container .fet-box {
   text-align: center;
@@ -535,11 +547,11 @@ body {
   margin: 0 0 30px 0;
   color: white;
 }
-.testimonals .container .test-boxs{
+.testimonals .container .test-boxs {
   display: grid;
-  grid-template-columns: repeat(auto-fit , minmax(280px , 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 20px;
-} 
+}
 .testimonals .container .test-box {
   position: relative;
   z-index: 2;
@@ -701,61 +713,113 @@ body {
 }
 /* End Contact US Section  */
 
-/* Start Responsiv System  */
+/* Start Footer Section */
+.footer{
+  background-color: var(--main-color);
+  padding: 15px;
+  text-align: center;
+  color: white;
+}
+.footer p{
+  font-weight: bold;
+}
+/* Start Footer Section */
+
+/* Start All Responsiv System  */
 
 @media (max-width: 576px) {
   /*small screen*/
   .about-us .img-box {
-    display: none;  
+    display: none;
   }
-    .intro-text {
+  .intro-text {
     width: 100%;
   }
-  .our-skills .container{
-    width: 100%
+  .our-skills .container {
+    width: 100%;
   }
-  .our-skills .container .skill-box{
+  .our-skills .container .skill-box {
     width: 95%;
     margin: auto;
   }
   .our-feturs .container {
     width: 95%;
   }
+
+  .popup-box {
+    width: 95%;
+  }
 }
 @media (min-width: 576px) {
   /*small screen*/
   .about-us .img-box {
-    display: none;  
+    display: none;
   }
   .intro-text {
     width: 100%;
   }
-  .our-skills .container{
-    width: 95%
+  .our-skills .container {
+    width: 95%;
   }
-  .our-skills .container .skill-box{
-    width: 100%
+  .our-skills .container .skill-box {
+    width: 100%;
   }
-
+}
+@media (max-width: 767px) {
+  .timline .timline-contant .left,
+  .timline .timline-contant .right {
+    width: 100%;
+    padding-bottom: 20px;
+  }
+  .timline .timline-contant .right::after,
+  .timline .timline-contant .left::after{
+    display: none;
+  }
+  .timline .timline-contant .right::before,
+  .timline .timline-contant .left::before {
+    display: none;
+  }
 }
 @media (min-width: 768px) {
   /*meduiam screen*/
 
-  .our-skills .container .skill-box{
-    width: 80%
+  .our-skills .container .skill-box {
+    width: 80%;
   }
   .intro-text {
     width: 50%;
   }
-
 }
 
+@media (max-width: 975px) {
+  .contact .container form {
+    gap: 0;
+  }
+}
 @media (max-width: 990px) {
   .link-container ul {
     display: none;
   }
   .links-toggle {
     display: block;
+  }
+  .link-container ul.open {
+    display: block;
+    position: absolute;
+    background-color: #fff;
+    width: 100%;
+    top: 50px;
+    right: 0;
+    padding: 20px;
+    border-radius: 5px;
+  }
+  .link-container ul.open li {
+    margin-bottom: 10px;
+    border-bottom: 2px solid var(--main-color);
+    padding: 5px;
+  }
+  .link-container ul.open li a {
+    color: var(--main-color);
   }
 }
 @media (min-width: 992px) {
@@ -765,13 +829,12 @@ body {
   .link-container ul {
     display: flex;
   }
-    .about-us .img-box {
-    display: block;  
+  .about-us .img-box {
+    display: block;
   }
 }
 
 @media (max-width: 1177px) {
-
   .our-feturs .container .fet-box {
     width: 80%;
     margin: auto;
