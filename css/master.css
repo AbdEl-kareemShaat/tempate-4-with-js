@@ -714,13 +714,17 @@ body {
 /* End Contact US Section  */
 
 /* Start Footer Section */
-.footer{
+.footer {
   background-color: var(--main-color);
   padding: 15px;
   text-align: center;
   color: white;
 }
-.footer p{
+.footer hr {
+  border-color: white;
+  border-style: solid;
+}
+.footer p {
   font-weight: bold;
 }
 /* Start Footer Section */
@@ -772,7 +776,7 @@ body {
     padding-bottom: 20px;
   }
   .timline .timline-contant .right::after,
-  .timline .timline-contant .left::after{
+  .timline .timline-contant .left::after {
     display: none;
   }
   .timline .timline-contant .right::before,
